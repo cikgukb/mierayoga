@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Master Mira Yoga | Bandar Kinrara</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23244b3f'/%3E%3Ctext x='32' y='42' font-size='30' text-anchor='middle' fill='%23fffdf8' font-family='Georgia,serif'%3EM%3C/text%3E%3C/svg%3E"
+    />
+    <meta
+      name="description"
+      content="Book beginner-friendly yoga sessions with Master Mira in Bandar Kinrara. Private, small group, prenatal, and restorative classes available."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Master Mira Yoga home">
+        <span class="brand-mark" aria-hidden="true">M</span>
+        <span class="brand-text">
+          <span>Master Mira</span>
+          <small>Yoga Studio</small>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#classes" data-i18n="navClasses">Classes</a>
+        <a href="#approach" data-i18n="navApproach">Approach</a>
+        <a href="#location" data-i18n="navLocation">Bandar Kinrara</a>
+        <a href="#booking" data-i18n="navBooking">Appointment</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="language-toggle" aria-label="Language selector">
+          <button class="language-btn is-active" type="button" data-lang="en">EN</button>
+          <button class="language-btn" type="button" data-lang="ms">BM</button>
+        </div>
+        <a class="header-cta" href="#booking" data-i18n="headerCta">Book</a>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero-section" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="heroEyebrow">Bandar Kinrara yoga guidance</p>
+          <h1 id="hero-title">
+            <span data-i18n="heroTitleA">Learn yoga with</span>
+            <span class="serif" data-i18n="heroTitleB">Master Mira</span>
+          </h1>
+          <p class="hero-text" data-i18n="heroText">
+            Calm, precise classes for beginners and returning students who want better mobility,
+            breath, and strength without feeling rushed.
+          </p>
+          <div class="hero-actions">
+            <a class="primary-btn" href="#booking" data-i18n="heroPrimary">Set an appointment</a>
+            <a class="secondary-btn" href="#classes" data-i18n="heroSecondary">View class options</a>
+          </div>
+          <ul class="trust-list" aria-label="Class highlights">
+            <li>
+              <strong data-i18n="trustOneTitle">Beginner safe</strong>
+              <span data-i18n="trustOneText">clear pose corrections</span>
+            </li>
+            <li>
+              <strong data-i18n="trustTwoTitle">Local studio</strong>
+              <span data-i18n="trustTwoText">Bandar Kinrara focus</span>
+            </li>
+            <li>
+              <strong data-i18n="trustThreeTitle">Flexible slots</strong>
+              <span data-i18n="trustThreeText">morning and evening</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero-visual" aria-label="Yoga class with Master Mira">
+          <img
+            src="assets/master-mira-yoga-studio.png"
+            alt="A calm yoga instructor guiding a small class in a bright studio"
+          />
+          <div class="studio-note">
+            <span data-i18n="studioNoteLabel">Next studio intake</span>
+            <strong data-i18n="studioNoteValue">Small group, 6 students max</strong>
+          </div>
+        </div>
+
+        <form class="booking-panel" id="booking" aria-labelledby="booking-title">
+          <div>
+            <p class="panel-kicker" data-i18n="bookingKicker">Appointment request</p>
+            <h2 id="booking-title" data-i18n="bookingTitle">Choose your first session</h2>
+            <p class="panel-text" data-i18n="bookingText">
+              Pick a preferred class, date, and time. Master Mira will confirm the final slot.
+            </p>
+          </div>
+
+          <div class="form-grid">
+            <label>
+              <span data-i18n="nameLabel">Full name</span>
+              <input id="name" name="name" type="text" autocomplete="name" required />
+            </label>
+            <label>
+              <span data-i18n="contactLabel">Phone or email</span>
+              <input id="contact" name="contact" type="text" autocomplete="email" required />
+            </label>
+            <label>
+              <span data-i18n="classLabel">Class type</span>
+              <select id="classType" name="classType" required>
+                <option value="Foundation Flow" data-i18n="classFoundation">Foundation Flow</option>
+                <option value="Private Alignment" data-i18n="classPrivate">Private Alignment</option>
+                <option value="Prenatal Calm" data-i18n="classPrenatal">Prenatal</option>
+                <option value="Restorative Stretch" data-i18n="classRestorative">
+                  Restorative
+                </option>
+              </select>
+            </label>
+            <label>
+              <span data-i18n="dateLabel">Preferred date</span>
+              <input id="date" name="date" type="date" required />
+            </label>
+            <label>
+              <span data-i18n="timeLabel">Preferred time</span>
+              <select id="time" name="time" required>
+                <option value="7:30 AM">7:30 AM</option>
+                <option value="9:00 AM">9:00 AM</option>
+                <option value="6:15 PM">6:15 PM</option>
+                <option value="8:00 PM">8:00 PM</option>
+              </select>
+            </label>
+            <label>
+              <span data-i18n="goalLabel">Main goal</span>
+              <select id="goal" name="goal" required>
+                <option value="Improve flexibility" data-i18n="goalFlexibility">
+                  Flexibility
+                </option>
+                <option value="Reduce stress" data-i18n="goalStress">Stress relief</option>
+                <option value="Build strength" data-i18n="goalStrength">Strength</option>
+                <option value="Start safely" data-i18n="goalStart">Safe start</option>
+              </select>
+            </label>
+          </div>
+
+          <label class="message-field">
+            <span data-i18n="messageLabel">Anything Master Mira should know?</span>
+            <textarea id="message" name="message" rows="3"></textarea>
+          </label>
+
+          <button class="submit-btn" type="submit" data-i18n="submitBooking">
+            Request appointment
+          </button>
+          <p class="privacy-note" data-i18n="privacyNote">
+            Your details stay on this page for now. Add a WhatsApp or email integration when ready.
+          </p>
+          <div class="confirmation" id="confirmation" hidden role="status" aria-live="polite"></div>
+        </form>
+      </section>
+
+      <section class="section-strip" id="classes" aria-labelledby="classes-title">
+        <div class="section-heading">
+          <p class="eyebrow" data-i18n="classesEyebrow">Class formats</p>
+          <h2 id="classes-title" data-i18n="classesTitle">Start where your body feels ready</h2>
+          <p data-i18n="classesText">
+            Each format keeps groups small, cues precise, and pace gentle enough for real learning.
+          </p>
+        </div>
+        <div class="class-grid">
+          <article class="class-card">
+            <span>01</span>
+            <h3 data-i18n="cardOneTitle">Foundation Flow</h3>
+            <p data-i18n="cardOneText">
+              A steady beginner sequence for posture, breathing, and basic movement confidence.
+            </p>
+          </article>
+          <article class="class-card">
+            <span>02</span>
+            <h3 data-i18n="cardTwoTitle">Private Alignment</h3>
+            <p data-i18n="cardTwoText">
+              One-to-one coaching for tight shoulders, lower back care, or confidence before joining a group.
+            </p>
+          </article>
+          <article class="class-card">
+            <span>03</span>
+            <h3 data-i18n="cardThreeTitle">Restorative Stretch</h3>
+            <p data-i18n="cardThreeText">
+              Low-pressure evening sessions for stress release, recovery, and better sleep rhythm.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="approach-section" id="approach" aria-labelledby="approach-title">
+        <div class="approach-copy">
+          <p class="eyebrow" data-i18n="approachEyebrow">Master Mira's approach</p>
+          <h2 id="approach-title" data-i18n="approachTitle">
+            Technical enough to be safe, calm enough to return to.
+          </h2>
+          <p data-i18n="approachText">
+            Sessions combine breath, mobility, and alignment checks so students know what to feel,
+            not just what pose to copy.
+          </p>
+        </div>
+        <div class="approach-list" aria-label="Teaching approach">
+          <div>
+            <strong data-i18n="approachOneTitle">Posture first</strong>
+            <p data-i18n="approachOneText">Simple modifications for knees, back, neck, and wrists.</p>
+          </div>
+          <div>
+            <strong data-i18n="approachTwoTitle">Quiet progression</strong>
+            <p data-i18n="approachTwoText">Class plans build gently instead of pushing intensity too fast.</p>
+          </div>
+          <div>
+            <strong data-i18n="approachThreeTitle">Clear aftercare</strong>
+            <p data-i18n="approachThreeText">Students leave with tiny home practices they can actually repeat.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="location-section" id="location" aria-labelledby="location-title">
+        <div>
+          <p class="eyebrow" data-i18n="locationEyebrow">Made for Bandar Kinrara</p>
+          <h2 id="location-title" data-i18n="locationTitle">A local yoga routine that fits your week</h2>
+          <p data-i18n="locationText">
+            Appointment slots are arranged around Bandar Kinrara, Puchong, with class times that
+            fit school runs, office commutes, and quiet evening resets.
+          </p>
+          <div class="location-meta">
+            <strong data-i18n="locationAddressLabel">Location</strong>
+            <span data-i18n="locationAddress">Bandar Kinrara, 47180 Puchong, Selangor</span>
+          </div>
+          <a
+            class="map-link"
+            href="https://maps.app.goo.gl/W8g5edheXoSohWWz5"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-i18n="openMaps"
+          >
+            Open in Google Maps
+          </a>
+        </div>
+        <div class="map-frame" aria-label="Google Map for Bandar Kinrara">
+          <iframe
+            title="Google Map showing Bandar Kinrara, Puchong, Selangor"
+            src="https://www.google.com/maps?q=Bandar%20Kinrara%2C%2047180%20Puchong%2C%20Selangor&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen
+          ></iframe>
+        </div>
+      </section>
+
+      <section class="faq-section" aria-labelledby="faq-title">
+        <div class="section-heading compact">
+          <p class="eyebrow" data-i18n="faqEyebrow">Before you come</p>
+          <h2 id="faq-title" data-i18n="faqTitle">Simple answers for first-timers</h2>
+        </div>
+        <div class="faq-grid">
+          <details>
+            <summary data-i18n="faqOneQ">Do I need yoga experience?</summary>
+            <p data-i18n="faqOneA">No. Foundation Flow is designed for beginners and returning students.</p>
+          </details>
+          <details>
+            <summary data-i18n="faqTwoQ">Can I book a private session?</summary>
+            <p data-i18n="faqTwoA">
+              Yes. Choose Private Alignment in the appointment form and add your goal in the message.
+            </p>
+          </details>
+          <details>
+            <summary data-i18n="faqThreeQ">What should I bring?</summary>
+            <p data-i18n="faqThreeA">
+              Wear comfortable clothes, bring water, and arrive a few minutes early for setup.
+            </p>
+          </details>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <strong>Master Mira Yoga</strong>
+        <p data-i18n="footerText">Gentle, precise yoga learning for Bandar Kinrara.</p>
+      </div>
+      <a href="#booking" data-i18n="footerCta">Set an appointment</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
